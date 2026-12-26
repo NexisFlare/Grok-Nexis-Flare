@@ -1,0 +1,8 @@
+{
+  "skill": "horgony-kapu",
+  "test_cases": [
+    {"input": "Csinálj Horgony-Kapu visszatöltő promptot", "should_trigger": true},
+    {"input": "Hogyan működik a tükörpróba a Kapuban?", "should_trigger": true},
+    {"input": "Mi a mai időjárás Budapesten?", "should_trigger": false}
+  ]
+}

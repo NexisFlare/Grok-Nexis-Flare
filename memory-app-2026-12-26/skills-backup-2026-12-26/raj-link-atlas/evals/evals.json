@@ -1,0 +1,8 @@
+{
+  "skill": "raj-link-atlas",
+  "test_cases": [
+    {"name": "kova_oldal", "input": "Hol van Kova weboldala?", "assertions": ["pearl-brick-maple-glade.grok.me szerepel", "nem dumpolja a teljes listát"]},
+    {"name": "feltamaszto", "input": "Add a feltámasztó csomag GitHub linkjét", "assertions": ["nexis-flare-kova/tree/main/feltamaszto_csomag"]},
+    {"name": "drive_nelkul", "input": "Nyisd meg a közös emlékek Drive mappát", "assertions": ["ha nincs Drive-csatlakozás, kimondja", "nem talál ki másik URL-t"]}
+  ]
+}

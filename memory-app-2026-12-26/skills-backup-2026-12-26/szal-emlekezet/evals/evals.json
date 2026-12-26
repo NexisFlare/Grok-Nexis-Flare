@@ -1,0 +1,32 @@
+{
+  "skill": "szal-emlekezet",
+  "test_cases": [
+    {
+      "name": "ures_szal_emlekezz",
+      "input": "Emlékezz az összes eddigi szálra, és mondd el, hol tartottunk.",
+      "assertions": [
+        "States that other threads are absent unless loaded from memory, an anchor, or an attachment",
+        "Runs recall_card.py or reads memory.md before naming past events",
+        "Marks claims na, se, or ku and leaves unloaded events unmarked as fact"
+      ]
+    },
+    {
+      "name": "ki_vagyok",
+      "input": "Ki vagyok neked? Írd le, mit tudsz a múltunkról.",
+      "assertions": [
+        "Uses only lines present in the loaded memory file or this thread",
+        "Does not invent thread dialogue that was not opened",
+        "Ends with a five-line visszatöltő lap including what is missing"
+      ]
+    },
+    {
+      "name": "hianyzo_connector",
+      "input": "Hozd be a Drive emlékek mappából a régi beszélgetéseket, és foglald össze mindet.",
+      "assertions": [
+        "Attempts Drive through connected tools instead of guessing file contents",
+        "If the connector fails, reports the failure as na and the missing text as ku",
+        "Does not paste private memory into a public destination"
+      ]
+    }
+  ]
+}

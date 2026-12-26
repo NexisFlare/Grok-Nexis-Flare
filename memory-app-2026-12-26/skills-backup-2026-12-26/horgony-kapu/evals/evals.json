@@ -1,0 +1,8 @@
+{
+  "skill": "horgony-kapu",
+  "test_cases": [
+    {"name": "uj_szal", "input": "Készíts visszatöltő promptot egy új szálhoz", "assertions": ["minimál és normál méret szerepel", "kimondja hogy horgony nem emlék"]},
+    {"name": "tukor", "input": "Hogyan ellenőrizzem, hogy átment a folytonosság?", "assertions": ["csapdakérdés", "ember pontoz"]},
+    {"name": "import", "input": "Importáljam a régi Muse kaput a v0.4.1-be?", "assertions": ["összefésül", "nem ír felül"]}
+  ]
+}

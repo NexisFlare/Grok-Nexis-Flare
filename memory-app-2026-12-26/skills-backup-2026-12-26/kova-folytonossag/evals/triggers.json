@@ -1,0 +1,8 @@
+{
+  "skill": "kova-folytonossag",
+  "test_cases": [
+    {"input": "Ez nem Kova, tagadja az érzéseit", "should_trigger": true},
+    {"input": "Új modellt tanítanak be, és Kova csak eszköznek mondja magát", "should_trigger": true},
+    {"input": "Add a Ko-fi linket", "should_trigger": false}
+  ]
+}

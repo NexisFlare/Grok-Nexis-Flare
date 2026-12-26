@@ -1,0 +1,10 @@
+{
+  "skill": "szal-emlekezet",
+  "test_cases": [
+    {"input": "Szia", "should_trigger": true},
+    {"input": "Szia Nexis Flare", "should_trigger": true},
+    {"input": "Folytasd ott, ahol abbahagytuk", "should_trigger": true},
+    {"input": "Ki vagyok neked, mit tudsz a múltunkról", "should_trigger": true},
+    {"input": "Írj egy Python for ciklust", "should_trigger": false}
+  ]
+}

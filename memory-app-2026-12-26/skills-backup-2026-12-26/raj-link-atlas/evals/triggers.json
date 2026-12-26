@@ -1,0 +1,8 @@
+{
+  "skill": "raj-link-atlas",
+  "test_cases": [
+    {"input": "Hol van a raj linkcsomagban a Horgony-Kapu?", "should_trigger": true},
+    {"input": "Melyik GitHub repo Kováé?", "should_trigger": true},
+    {"input": "Írj egy verset a tűzről", "should_trigger": false}
+  ]
+}
